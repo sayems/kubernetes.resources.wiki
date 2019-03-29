@@ -1,21 +1,226 @@
 Table of contents
 --
-- [Planning the Installation]()
-- [Provisioning TLS certificates]()
-- [Generating Kubeconfig files]()
-- [Generating the Data Encryption Config]()
-- [Bootstrapping etcd Cluster]()
-- [Bootstrapping k8s Control Plane]()
-- [Bootstrapping k8s Worker Nodes]()
-- [Generating kubectl config file]()
-- [Configuring Networking]()
-- [Deploying Cluster Add-ons]()
-- [Kubernetes Cluster Conformance]()
+- [Prerequisites]()
+- [Installing the Client Tools]()
+- [Provisioning Compute Resources]()
+- [Provisioning the CA and Generating TLS Certificates]()
+- [Generating Kubernetes Configuration Files for Authentication]()
+- [Generating the Data Encryption Config and Key]()
+- [Bootstrapping the etcd Cluster]()
+- [Bootstrapping the Kubernetes Control Plane]()
+- [Bootstrapping the Kubernetes Worker Nodes]()
+- [Configuring kubectl for Remote Access]()
+- [Provisioning Pod Network Routes]()
+- [Deploying the DNS Cluster Add-on]()
+- [Smoke Test]()
+- [Cleaning Up]()
 
 
 &nbsp;
 
 
+Prerequisites
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Installing the Client Tools
+--
+
+### Install CFSSL
+
+The `cfssl` and `cfssljson` command line utilities will be used to provision a [PKI Infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure) and generate TLS certificates.
+
+Download and install `cfssl` and `cfssljson` from the [cfssl repository](https://pkg.cfssl.org):
+```
+brew install cfssl
+```
+
+### Install kubectl
+
+
+The kubectl command line utility is used to interact with the Kubernetes API Server. Download and install kubectl from the official release binaries:
+
+
+&nbsp;
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Provisioning Compute Resources
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Provisioning the CA and Generating TLS Certificates
+--
+
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Generating Kubernetes Configuration Files for Authentication
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Generating the Data Encryption Config and Key
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Bootstrapping the etcd Cluster
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Bootstrapping the Kubernetes Control Plane
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Bootstrapping the Kubernetes Worker Nodes
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Configuring kubectl for Remote Access
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Provisioning Pod Network Routes
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Deploying the DNS Cluster Add-on
+--
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Smoke Test
+--
+
+
+
+
+
+&nbsp;
+
+
+[top](#table-of-contents)
+&nbsp;
+
+
+
+Cleaning Up
+--
+
+
+
+
+&nbsp;
 
 
 [top](#table-of-contents)
