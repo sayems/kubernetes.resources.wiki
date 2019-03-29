@@ -40,16 +40,20 @@ Installing the Client Tools
 
 The `cfssl` and `cfssljson` command line utilities will be used to provision a [PKI Infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure) and generate TLS certificates.
 
-Download and install `cfssl` and `cfssljson` from the [cfssl repository](https://pkg.cfssl.org):
+You can install `cfssl` and `cfssljson` with Homebrew by running the following command:
 ```
 brew install cfssl
 ```
 
 ### Install kubectl
 
+The kubectl command line utility is used to interact with the Kubernetes API Server. 
 
-The kubectl command line utility is used to interact with the Kubernetes API Server. Download and install kubectl from the official release binaries:
+You can install ```kubectl``` with Homebrew by running the following command:
 
+```
+brew install kubernetes-cli
+```
 
 &nbsp;
 
