@@ -19,7 +19,7 @@ There are a lot of helpful Kubernetes resources on the internet. This is a short
 |:-:|:------------------------------------------------------------------------------------------------------------:|:----------------:|:-------------:|:------------------------------------------:|:-------------:|-------------------------------------------------------------|
 | 1 | [Docker and Kubernetes: The Complete Guide](https://www.udemy.com/docker-and-kubernetes-the-complete-guide/) | 12 hours         | $11.99        | [Udemy](https://www.udemy.com/)            | Terminal      | [Github](https://github.com/StephenGrider/multi-k8s)        |
 | 2 | [Kubernetes the Hard Way](https://linuxacademy.com/containers/training/course/name/kubernetes-the-hard-way)  | 17.5 hours       | $49 per month | [Linux Academy](https://linuxacademy.com/) | Docker        | [Githtub](https://github.com/linuxacademy/kthw-lab-scripts) |
-| 3 | [Kubernetes Course from a DevOps guru](https://www.udemy.com/kubernetes-from-a-devops-kubernetes-guru/)      | 8 hours          | $11.99        | [Udemy](https://www.udemy.com/)            | Docker        |                                                             |
+| 3 | [Kubernetes Course from a DevOps guru](https://www.udemy.com/kubernetes-from-a-devops-kubernetes-guru/)      | 8 hours          | $11.99        | [Udemy](https://www.udemy.com/)            | Docker        |  [Github](https://github.com/LevelUpEducation/kubernetes-demo) |
 | 4 | [Kubernetes Microservices](https://www.udemy.com/kubernetes-microservices/)                                  | 12.5 hours hours | $11.99        | [Udemy](https://www.udemy.com/)            | Docker        | [Github](https://github.com/DickChesterwood/k8s-fleetman)   |
 
 
