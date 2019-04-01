@@ -70,6 +70,29 @@ Volumes
 --
 
 
+### [hostPath](https://kubernetes.io/docs/concepts/storage/volumes/#hostpath)
+```yml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pd
+spec:
+  containers:
+  - image: k8s.gcr.io/test-webserver
+    name: test-container
+    volumeMounts:
+    - mountPath: /test-pd
+      name: test-volume
+  volumes:
+  - name: test-volume
+    hostPath:
+      # directory location on host
+      path: /data
+      # this field is optional
+      type: Directory
+```
+
+
 
 [top](#table-of-contents)
 &nbsp;
