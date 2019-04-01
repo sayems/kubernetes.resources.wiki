@@ -6,6 +6,7 @@ Table of contents
   - [Configure k8s cluster](#configure-k8s-cluster)
   - [Run Docker as a non-root user](#run-docker-as-a-non-root-user)
   - [Troubleshooting](#troubleshooting)
+- [Setting up Helm](https://github.com/sayems/kubernetes.resources/wiki/Kubernetes-Helm)
 - [Using SSHFS to Mount Vagrant on Mac](#using-sshfs-to-mount-vagrant-on-mac)
 
 
