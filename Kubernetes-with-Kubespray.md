@@ -8,6 +8,7 @@ Table of contents
   - [Troubleshooting](#troubleshooting)
 - [Setting up Helm](https://github.com/sayems/kubernetes.resources/wiki/Kubernetes-Helm)
 - [Using SSHFS to Mount Vagrant on Mac](#using-sshfs-to-mount-vagrant-on-mac)
+- [Remote Kubernetes Cluster](#remote-kubernetes-cluster)
 
 
 &nbsp;
@@ -126,5 +127,21 @@ Mounting your remote directory
 ```
 $ sshfs vagrant@172.17.8.101:/home/vagrant ~/Desktop/k8s
 ```
+
 [top](#table-of-contents)
 &nbsp;
+
+
+Remote Kubernetes Cluster
+--
+
+To connect to a remote Kubernetes cluster from you Mac, you'll need copy the Kubernetes credentials to your home directory as shown below.
+
+```
+scp -r vagrant@172.17.8.101:/home/vagrant/.kube $HOME/.kube/
+```
+
+That’s all you have to do. Your local Kubectl should be able to connect with the remote Kubernetes cluster now.
+
+
+[top](#table-of-contents)
