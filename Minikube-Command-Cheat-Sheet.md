@@ -1,6 +1,5 @@
 To help you get comfortable managing your Kurbernetes dev environment in minikube quickly, this document contains a wide variety of sample commands, including complex samples, for **minikube** and **kubectl**.
 
-- [Minikube Command Cheat Sheet](#minikube-command-cheat-sheet)
 - [Minikube Commands](#minikube-commands)
 - [Dashboards](#dashboards)
 - [Kubectl Commands](#kubectl-commands)
