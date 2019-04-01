@@ -6,6 +6,7 @@ Table of contents
   - [Configure k8s cluster](#configure-k8s-cluster)
   - [Run Docker as a non-root user](#run-docker-as-a-non-root-user)
   - [Troubleshooting](#troubleshooting)
+- [Using SSHFS to Mount Vagrant on Mac](#using-sshfs-to-mount-vagrant-on-mac)
 
 
 &nbsp;
@@ -104,5 +105,25 @@ Now run the command again:
 vagrant@k8s-1:~$ kubectl get nodes
 ```
 
+[top](#table-of-contents)
+&nbsp;
+
+
+Using SSHFS to Mount Vagrant on Mac
+--
+
+Copy your public key to your Vagrant box
+```
+ssh-copy-id vagrant@172.17.8.101
+```
+
+Create a local directory
+```
+$ mkdir ~/Desktop/raspi1
+```
+Mounting your remote directory
+```
+$ sshfs vagrant@172.17.8.101:/home/vagrant ~/Desktop/k8s
+```
 [top](#table-of-contents)
 &nbsp;
