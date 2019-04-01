@@ -15,13 +15,16 @@ Since Minikube is running locally instead of on a cloud provider, certain provid
 - [Check k8s](#check-k8s)
 - [Use minikube's built-in docker daemon](#use-minikubes-built-in-docker-daemon)
 - [Build, deploy and run an image on your local k8s setup](#build-deploy-and-run-an-image-on-your-local-k8s-setup)
+- [Minikube Cheat Sheet](https://github.com/sayems/kubernetes.resources/wiki/Minikube-Command-Cheat-Sheet)
 - [Dashboard](#dashboard)
 - [Minikube Add-ons](https://github.com/kubernetes/minikube/blob/master/docs/addons.md)
+- [Minikube config](#minikube config)
 - [Delete deployment of my-app](#delete-deployment-of-my-app)
 - [Reset everything](#reset-everything)
 
 
 &nbsp;
+
 
 Before you begin
 --
@@ -48,7 +51,10 @@ Prerequisites
 
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -69,7 +75,10 @@ You can install it by running the following command:
 ```
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -85,7 +94,10 @@ GitCommit:"f38e43b221d08850172a9a4ea785a86a3ffa3b3a", GitTreeState:"clean", Buil
 ```  
     
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -101,7 +113,10 @@ This can take a while, expected output:
 Great! You now have a running Kubernetes cluster locally. Minikube started a virtual machine for you, and a Kubernetes cluster is now running in that VM.
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -115,7 +130,10 @@ Should output something like:
     minikube   Ready     <none>    40s       v1.7.5
     
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -138,7 +156,10 @@ First setup a local registry, so Kubernetes can pull the image(s) from there:
     docker run -d -p 5000:5000 --restart=always --name registry registry:2
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -164,7 +185,10 @@ httpd                                                  2.4-alpine          fe261
 ```
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -186,7 +210,10 @@ minikube service my-app --url
 This should give an output like `http://192.168.99.100:30304` (the port will most likely differ). Go there with your favorite browser, you should see "Hello world!". You just accessed your application from outside of your local Kubernetes cluster!
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
     
@@ -204,8 +231,74 @@ The dashboard will open in your default browser. Unlike with GKE, you won’t ne
 
 
 
-[top](#table-of-contents)
 &nbsp;
+
+[top](#table-of-contents)
+
+&nbsp;
+
+
+
+Minikube config
+--
+Minikube starts with some default VM configs for any modern machine.
+```
+DefaultMemory       = 2048
+DefaultCPUS         = 2
+DefaultDiskSize     = "20g"
+MinimumDiskSizeMB   = 2000
+DefaultVMDriver     = "virtualbox"
+```
+
+Which is fine for most of the time. But for various reasons, the defaults may not be what one needs. The VM configs can be overridden by passing flags like:
+```
+$ minikube start --memory 1024
+```
+But let’s say, we are constrained by memory on the system and missing the flag could result in freezing the whole system due to a 2GB memory VM. To avoid this, minikube config file can be set to override the defaults all the time. The config file is located at ```~/.minikube/config/config.json```, until explicitly changed. The config can be used to enable/disable k8s add-ons and set various parameter values for the setup.
+
+To get the names of the configurable fields, run ```minikube config -h```.
+
+Configurable fields:
+ * vm-driver
+ * v
+ * cpus
+ * disk-size
+ * host-only-cidr
+ * memory
+ * log_dir
+ * kubernetes-version
+ * iso-url
+ * WantUpdateNotification
+ * ReminderWaitPeriodInHours
+ * WantReportError
+ * WantReportErrorPrompt
+ * WantKubectlDownloadMsg
+ * profile
+ * dashboard
+ * addon-manager
+ * default-storageclass
+ * kube-dns
+ * heapster
+ * ingress
+ * registry
+ * registry-creds
+ * default-storageclass
+ * hyperv-virtual-switch
+ * disable-driver-mounts
+
+That’s the configurable fields at the time of writing this post. ```minikube config``` command lets you change the config without manually editing the config file.
+
+```
+$ minikube config set memory 1024
+$ minikube config set disk-size 2000MB
+```
+
+&nbsp;
+
+[top](#table-of-contents)
+
+&nbsp;
+
 
     
 # Delete deployment of my-app
@@ -216,7 +309,10 @@ kubectl delete service my-app
 You're now good to go and deploy other images!
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -229,7 +325,10 @@ brew uninstall kubectl;
 brew cask uninstall docker virtualbox minikube;
 ```
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -239,5 +338,6 @@ Last tested on 2017 October 20th
 macOS Sierra 10.12.6
 
 
-[top](#table-of-contents)
 &nbsp;
+
+[top](#table-of-contents)
