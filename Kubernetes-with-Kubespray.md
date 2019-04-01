@@ -137,8 +137,8 @@ Remote Kubernetes Cluster
 
 To connect to a remote Kubernetes cluster from you Mac, you'll need copy the Kubernetes credentials to your home directory as shown below.
 
-```
-scp -r vagrant@172.17.8.101:/home/vagrant/.kube $HOME/.kube/
+```bash
+scp -r vagrant@172.17.8.101:/home/vagrant/.kube ~/.kube/
 ```
 
 That’s all you have to do. Your local Kubectl should be able to connect with the remote Kubernetes cluster now.
