@@ -252,7 +252,7 @@ DefaultVMDriver     = "virtualbox"
 
 Which is fine for most of the time. But for various reasons, the defaults may not be what one needs. The VM configs can be overridden by passing flags like:
 ```
-$ minikube start --memory 1024
+$ minikube stop && minikube start --cpus 4 --memory 8192
 ```
 But let’s say, we are constrained by memory on the system and missing the flag could result in freezing the whole system due to a 2GB memory VM. To avoid this, minikube config file can be set to override the defaults all the time. The config file is located at ```~/.minikube/config/config.json```, until explicitly changed. The config can be used to enable/disable k8s add-ons and set various parameter values for the setup.
 
