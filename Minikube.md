@@ -18,7 +18,7 @@ Since Minikube is running locally instead of on a cloud provider, certain provid
 - [Minikube Cheat Sheet](https://github.com/sayems/kubernetes.resources/wiki/Minikube-Command-Cheat-Sheet)
 - [Dashboard](#dashboard)
 - [Minikube Add-ons](https://github.com/kubernetes/minikube/blob/master/docs/addons.md)
-- [Minikube config](#minikube config)
+- [Minikube config](#minikube-config)
 - [Delete deployment of my-app](#delete-deployment-of-my-app)
 - [Reset everything](#reset-everything)
 
