@@ -10,6 +10,7 @@ Table of contents
 - [SSH Config](#ssh-config)
 - [Using SSHFS to Mount Vagrant on Mac](#using-sshfs-to-mount-vagrant-on-mac)
 - [Remote Kubernetes Cluster](#remote-kubernetes-cluster)
+- [K8s Dashboard](#k8s-dashboard)
 
 
 &nbsp;
@@ -160,3 +161,11 @@ That’s all you have to do. Your local Kubectl should be able to connect with t
 
 
 [top](#table-of-contents)
+&nbsp;
+
+
+K8s Dashboard
+--
+
+You can access the Kubernetes Dashboard at the following URL\
+[https://first-master:6443/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/#!/login](https://172.17.8.101:6443/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/#!/login)
