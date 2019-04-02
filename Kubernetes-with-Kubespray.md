@@ -7,6 +7,7 @@ Table of contents
   - [Run Docker as a non-root user](#run-docker-as-a-non-root-user)
   - [Troubleshooting](#troubleshooting)
 - [Setting up Helm](https://github.com/sayems/kubernetes.resources/wiki/Kubernetes-Helm)
+- [SSH Config](#ssh-config)
 - [Using SSHFS to Mount Vagrant on Mac](#using-sshfs-to-mount-vagrant-on-mac)
 - [Remote Kubernetes Cluster](#remote-kubernetes-cluster)
 
@@ -111,12 +112,26 @@ vagrant@k8s-1:~$ kubectl get nodes
 &nbsp;
 
 
+SSH Config
+--
+If you want to ```ssh``` into your vagrant box without switching into the project directory and typing ```vagrant ssh k8s-1```. Simply copy ```vagrant ssh-config``` to your ```~/.ssh/config```
+
+```
+$ cd ~/Vagrant
+$ vagrant ssh-config >> ~/.ssh/config
+```
+This will allow you to use ```ssh k8s-1``` from anywhere.
+
+[top](#table-of-contents)
+&nbsp;
+
+
 Using SSHFS to Mount Vagrant on Mac
 --
 
 Copy your public key to your Vagrant box
-```
-ssh-copy-id vagrant@172.17.8.101
+```bash
+$ ssh-copy-id vagrant@k8s-1
 ```
 
 Create a local directory
@@ -125,7 +140,7 @@ $ mkdir ~/Desktop/raspi1
 ```
 Mounting your remote directory
 ```
-$ sshfs vagrant@172.17.8.101:/home/vagrant ~/Desktop/k8s
+$ sshfs vagrant@k8s-1:/home/vagrant ~/Desktop/k8s
 ```
 
 [top](#table-of-contents)
@@ -138,7 +153,7 @@ Remote Kubernetes Cluster
 To connect to a remote Kubernetes cluster from you Mac, you'll need copy the Kubernetes credentials to your home directory as shown below.
 
 ```bash
-scp -r vagrant@172.17.8.101:/home/vagrant/.kube ~/.kube/
+scp -r vagrant@k8s-1:/home/vagrant/.kube ~/.kube/
 ```
 
 That’s all you have to do. Your local Kubectl should be able to connect with the remote Kubernetes cluster now.
