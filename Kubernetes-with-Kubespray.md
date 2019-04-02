@@ -136,7 +136,7 @@ $ ssh-copy-id vagrant@k8s-1
 
 Create a local directory
 ```
-$ mkdir ~/Desktop/raspi1
+$ mkdir ~/Desktop/k8s
 ```
 Mounting your remote directory
 ```
