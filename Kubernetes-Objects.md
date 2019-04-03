@@ -11,16 +11,22 @@ Table of contents
 - [Namespaces](#namespaces)
 - [Labels and Selectors](#labels-and-selectors)
 
+&nbsp;
 
 [top](#table-of-contents)
+
 &nbsp;
 
 Pods
 --
 
 
-[top](#table-of-contents)
 &nbsp;
+
+[top](#table-of-contents)
+
+&nbsp;
+
 
 Services 
 --
@@ -62,7 +68,11 @@ Read more on [Medium](https://blog.getambassador.io/kubernetes-ingress-nodeport-
 ### Ingress
 
 
+
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -94,7 +104,10 @@ spec:
 
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
@@ -102,12 +115,20 @@ Namespaces
 --
 
 
-[top](#table-of-contents)
 &nbsp;
+
+[top](#table-of-contents)
+
+&nbsp;
+
 
 Labels and Selectors
 --
 
 
+
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
