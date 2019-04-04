@@ -90,7 +90,7 @@ subjects:
 ```
 Now, run the following command to create a service account for a dashboard:
 ```
-kubectl apply -f dashboard-adminuser.yaml to create them.
+kubectl apply -f dashboard.yaml to create them.
 ```
 
 &nbsp;
