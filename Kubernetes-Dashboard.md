@@ -14,7 +14,7 @@ Getting Started
 --
 Run the following command to deploy the dashboard:
 ```bash
-vagrant@k8s-master:~$ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v1.10.1/src/deploy/recommended/kubernetes-dashboard.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v1.10.1/src/deploy/recommended/kubernetes-dashboard.yaml
 ```
 **Note:** The K8s Dashboard URL may change in the future. If the following command doesn’t work, please make sure to visit the [Kubernetes Dashboard repo](https://github.com/kubernetes/dashboard) and confirm the new URL.
 
@@ -22,7 +22,7 @@ vagrant@k8s-master:~$ kubectl apply -f https://raw.githubusercontent.com/kuberne
 
 Check if your dashboard is running by executing the following command. 
 ```bash
-vagrant@k8s-master:~$ kubectl -n kube-system get pod | grep dashboard --color
+kubectl -n kube-system get pod | grep dashboard --color
 ```
 You should see a ```kubernetes-dashboard``` pod with the status ```running```.
 ```
@@ -41,7 +41,7 @@ Accessing the dashboard
 By default, the Dashboard isn’t accessible outside the cluster. To access Dashboard from your PC you must create a secure channel to your Kubernetes cluster. Run the following command:
 
 ```bash
-vagrant@k8s-master:~$ kubectl proxy &
+kubectl proxy &
 ```
 It will proxy the server between your PC and Kubernetes API server.
 
