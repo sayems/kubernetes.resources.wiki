@@ -38,7 +38,7 @@ kubernetes-dashboard-5f7b999d65-pkkrt   1/1     Running   0          16m
 Accessing the dashboard
 --
 
-By default, the Dashboard isn’t accessible outside the cluster. To access Dashboard from your PC you must create a secure channel to your Kubernetes cluster. Run the following command:
+By default, the Dashboard isn’t accessible outside the cluster. To access Dashboard from your PC you must create a secure channel to your Kubernetes cluster. Run the following command from your **Mac**:
 
 ```bash
 kubectl proxy &
