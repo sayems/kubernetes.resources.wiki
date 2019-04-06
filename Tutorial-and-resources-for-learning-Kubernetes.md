@@ -4,7 +4,7 @@ Table of contents
   - [Courses](#courses)
   - [Books](#books)
   - [Tutorials](#tutorials)
-  - [Article & Blog]()
+  - [Article & Blog](#article--Blog)
 - [Tools for Kubernetes](#tools-for-Kubernetes)
 
 
@@ -13,6 +13,19 @@ Table of contents
 Resources
 --
 There are a lot of helpful Kubernetes resources on the internet. This is a short list of my favorites courses and books!
+
+&nbsp;
+
+### Tutorials
+- [Interactive Tutorial - Creating a Cluster](https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-interactive/)
+- [Kubernetes By Example](http://kubernetesbyexample.com/)
+- [Play with Kubernetes](https://training.play-with-kubernetes.com/)
+- [Learn Kubernetes using Interactive Browser-Based Scenarios
+](https://www.katacoda.com/courses/kubernetes)
+
+
+&nbsp;
+
 
 ### Courses
 
@@ -24,10 +37,7 @@ There are a lot of helpful Kubernetes resources on the internet. This is a short
 | 4 | [Kubernetes Microservices](https://www.udemy.com/kubernetes-microservices/)                                  | 12.5 hours hours | $11.99        | [Udemy](https://www.udemy.com/)            | Docker        | [Github](https://github.com/DickChesterwood/k8s-fleetman)   |
 
 
-
-[top](#table-of-contents)
 &nbsp;
-
 
 
 ### Books
@@ -38,27 +48,33 @@ There are a lot of helpful Kubernetes resources on the internet. This is a short
 |   |                                                                            |       |        |                                                  |                                                       |
 
 
+&nbsp;
+
 [top](#table-of-contents)
+
 &nbsp;
 
 
-### Tutorials
-- [Interactive Tutorial - Creating a Cluster](https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-interactive/)
-- [Kubernetes By Example](http://kubernetesbyexample.com/)
-- [Play with Kubernetes](https://training.play-with-kubernetes.com/)
-- [Learn Kubernetes using Interactive Browser-Based Scenarios
-](https://www.katacoda.com/courses/kubernetes)
+Article & Blog
+--
+
+-
 
 
+&nbsp;
 
 [top](#table-of-contents)
+
 &nbsp;
+
 
 ### Tools for Kubernetes
 
 - [Kompose (Kubernetes + Compose)](https://github.com/kubernetes/kompose)
 
 
+&nbsp;
 
 [top](#table-of-contents)
+
 &nbsp;
