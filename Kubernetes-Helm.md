@@ -1,6 +1,7 @@
 Table of contents
 --
 - [Prerequisite](#prerequisite)
+- [Installing Helm](#installing-helm)
 - [Initialize Helm (Install Tiller)](#initialize-helm-install-tiller)
 - [Helmfile](#helmfile)
 - [Helm Hub](https://hub.helm.sh/)
@@ -11,9 +12,23 @@ Table of contents
 
 Prerequisite
 --
+- [Kubernetes with Vagrant and Ansible](https://github.com/sayems/kubernetes.resources/tree/master/k8s-vagrant)
 - [Kubernetes cluster on AWS with kops and Terraform
 ](https://github.com/sayems/kubernetes.resources/wiki/Kubernetes-cluster-on-AWS-with-kops-and-Terraform)
 
+
+&nbsp;
+
+
+Installing Helm
+--
+
+Installing Helm is actually pretty straightforward. Follow these steps:
+```
+$ curl https://raw.githubusercontent.com/helm/helm/master/scripts/get > get_helm.sh
+$ chmod 700 get_helm.sh
+$ ./get_helm.sh
+```
 
 &nbsp;
 
