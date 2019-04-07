@@ -124,6 +124,32 @@ token:      eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZ
 
 Now copy the token and paste it into ```Enter token``` field on log in screen and **Click Sign** in button 
 
+&nbsp;
+
+**Note**: If you receive any expired token errors, you can always run the following from your local machine to get a new token from the k8s-master:
+
+```
+ssh core@$MASTER_IP sudo kubeadm token create
+```
+
+The default Token expiration time is 900 seconds, which is 15 minutes, which means you have to get a new token every 15 minutes.
+
+
+You can change default time by adding ```token-ttl``` parameter, run the following command to modify the yaml file that creates the Dashboard and recreate it.
+
+```
+kubectl edit deployment kubernetes-dashboard -n kube-system
+```
+
+```
+ports:
+- containerPort: 8443
+  protocol: TCP
+args:
+  - --auto-generate-certificates
+  - --token-ttl=43200
+```
+
 
 &nbsp;
 [top](#table-of-contents)
