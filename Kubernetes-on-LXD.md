@@ -9,6 +9,8 @@ Table of contents
 --
 - [Prerequisite](#prerequisite)
 - [Installation](#Installation)
+  - [Install Vagrant](#install-vagrant)
+  - [Install Ansible](#install-ansible)
 
 
 &nbsp;
@@ -87,6 +89,17 @@ vagrant plugin install vagrant-lxc
 Finally, [configure sudo to be passwordless when using Vagrant LXC](https://github.com/fgrehm/vagrant-lxc#avoiding-sudo-passwords):
 ```
 vagrant lxc sudoers
+```
+
+&nbsp;
+
+### Install Ansible
+```
+apt-get update
+apt-get install -y software-properties-common
+apt-add-repository ppa:ansible/ansible	#回车确认
+apt-get update
+apt-get install ansible 
 ```
 
 
