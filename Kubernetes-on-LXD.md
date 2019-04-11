@@ -51,47 +51,8 @@ vagrant plugin install vagrant-lxc && \
 vagrant lxc sudoers
 ```
 
-For a step-by-step explanation, read on.
-
 &nbsp;
 
-### Install Vagrant
-
-
-For Ubuntu 18.04 Bionic or newer, you can just install from apt:
-```
-sudo apt install vagrant
-```
-For Ubuntu 16.04 Xenial and 14.04 Trusty, you’ll need a more recent version of Vagrant than what’s available in the official Ubuntu repositories.
-
-First uninstall any vagrant package you may have installed from the Ubuntu repository:
-```
-sudo apt-get purge vagrant
-```
-
-Now download and install the .deb package for [Vagrant](https://www.vagrantup.com/downloads.html). E.g.:
-```
-wget https://releases.hashicorp.com/vagrant/2.2.4/vagrant_2.2.4_x86_64.deb
-sudo dpkg -i vagrant*.deb
-```
-### Install remaining dependencies
-Now install git and lxc-related packages:
-```
-sudo apt-get install build-essential git ruby lxc lxc-templates cgroup-lite redir
-```
-
-### Install the vagrant lxc plugin
-```
-vagrant plugin install vagrant-lxc
-```
-
-### Configure sudo to be passwordless
-Finally, [configure sudo to be passwordless when using Vagrant LXC](https://github.com/fgrehm/vagrant-lxc#avoiding-sudo-passwords):
-```
-vagrant lxc sudoers
-```
-
-&nbsp;
 
 ### Install Ansible
 ```
