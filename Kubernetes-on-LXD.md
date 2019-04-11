@@ -7,12 +7,33 @@ The best way to create a Kubernetes cluster is to use Vagrant with LXC
 
 Table of contents
 --
+- [Prerequisite](#prerequisite)
 - [Installation](#Installation)
 
 
+&nbsp;
 
 [top](#table-of-contents)
+
 &nbsp;
+
+
+Prerequisite
+--
+- Ubuntu 18.04+
+- LXC 2.1+
+- Ansible 2.6+
+- Vagrant 2.2.4+
+  - Vagrant-lxc plugin
+- Kubernetes CLI
+
+
+&nbsp;
+
+[top](#table-of-contents)
+
+&nbsp;
+
 
 
 Installation
