@@ -41,7 +41,7 @@ Prerequisite
 Installation
 --
 
-If you’re in a hurry, you can just copy and paste the following commands into your terminal:
+If you’re in a hurry, you can just copy and paste the following commands into your terminal to install all the **```Prerequisite```** software:
 
 ### Install Vagrant
 ```
