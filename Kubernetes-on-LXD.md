@@ -60,11 +60,11 @@ vagrant lxc sudoers
 
 ### Install Ansible
 ```
-apt-get update
-apt-get install -y software-properties-common
-apt-add-repository ppa:ansible/ansible
-apt-get update
-apt-get install ansible 
+sudo apt-get update && \
+sudo apt-get install -y software-properties-common && \
+sudo apt-add-repository ppa:ansible/ansible && \
+sudo apt-get update && \
+sudo apt-get install ansible 
 ```
 
 
