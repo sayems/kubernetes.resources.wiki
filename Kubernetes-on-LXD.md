@@ -42,6 +42,8 @@ Installation
 --
 
 If you’re in a hurry, you can just copy and paste the following commands into your terminal:
+
+### Install Vagrant
 ```
 sudo apt-get -y purge vagrant && \
 wget https://releases.hashicorp.com/vagrant/2.2.4/vagrant_2.2.4_x86_64.deb && \
