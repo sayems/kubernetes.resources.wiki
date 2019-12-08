@@ -39,6 +39,7 @@ Table of contents
   - [Tutorials](https://github.com/sayems/kubernetes.resources/wiki/Tutorial-and-resources-for-learning-Kubernetes#tutorials)
 - [Tools for Kubernetes](https://github.com/sayems/kubernetes.resources/wiki/Tutorial-and-resources-for-learning-Kubernetes#tools-for-kubernetes)
   - [Kompose (Kubernetes + Compose)](https://github.com/sayems/kubernetes.resources/wiki/Tutorial-and-resources-for-learning-Kubernetes#tools-for-kubernetes)
+  - [Stern](https://github.com/wercker/stern)
 
 &nbsp;
 
