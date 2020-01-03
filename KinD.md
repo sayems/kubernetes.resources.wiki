@@ -11,20 +11,19 @@ If you’re on a Mac, the quickest way to install Go is with Homebrew:
 $ brew update
 $ brew install go --cross-compile-common
 ```
-Once installed, create a workspace, configure the [GOPATH](https://github.com/golang/go/wiki/GOPATH) and add the workspace's bin folder to your system path:
-
-```bash
-$ mkdir $HOME/go
-$ export GOPATH=$HOME/go
-$ export GOROOT=/usr/local/opt/go/libexec
-$ export PATH=$PATH:$GOPATH/bin
-$ export PATH=$PATH:$GOROOT/bin
-```
-
-Go Dependencies via [Godep](https://github.com/tools/godep)
+Once installed, configure the [GOPATH](https://github.com/golang/go/wiki/GOPATH) with [Godep](https://github.com/tools/godep)
 
 ```bash
 $ go get github.com/tools/godep
+```
+
+Now add the following to your `~/.zshrc` or `~/.bash_profile`
+```zsh
+export GOPATH=$HOME/go
+export GOROOT=/usr/local/opt/go/libexec
+export PATH=$PATH:$GOPATH/bin
+export PATH=$PATH:$GOROOT/bin
+
 ```
 
 
