@@ -1,5 +1,3 @@
-&nbsp;
-
 Instructions for installing [KinD](https://github.com/kubernetes-sigs/kind) (Kubernetes in Docker) on macOS
 
 &nbsp;
