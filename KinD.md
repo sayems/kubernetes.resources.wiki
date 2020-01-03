@@ -32,7 +32,7 @@ export PATH=$PATH:$GOROOT/bin
 
 ## Docker
 
-Install [Docker](https://docs.docker.com/install/) if you don't have it already.
+Install [Docker](https://hub.docker.com/editions/community/docker-ce-desktop-mac) if you don't have it already.
 
 ```bash
 brew cask install docker
