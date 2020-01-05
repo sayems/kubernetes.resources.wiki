@@ -67,6 +67,62 @@ kubectl create -f pod-definition.yml
 
 &nbsp;
 
+ReplicaSet
+--
+1. Lets deploy some pod with replication controller using yml file
+
+Create a `rs-definition.yml` file
+```yaml
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: myapp-replicaset
+  labels:
+    app: myapp
+    type: front-end
+spec:
+  template:
+    metadata:
+      name: myapp-pod
+      labels:
+        app: myapp
+        type: front-end
+    spec:
+      containers:
+        - name: nginx-controller
+          image: nginx
+  replicas: 3
+  selector:
+    matchLabels:
+      type: front-end
+```
+Deploy using following command
+```
+kubectl create -f rs-definition.yml
+```
+2. Get list of replication controller
+```
+kubectl get replicationset
+```
+3. Get list of Pods
+```
+kuberctl get pods
+```
+4. You can increase the number of pods by updating the yml definition file then running:
+```
+kubectl replace -f rs-definition.yml
+```
+5. You can also increase the number of pods by using scale command:
+```
+kubectl scale -replicas=6 -f rs-definition.yml
+```
+6. Delete replication set using:
+```
+kubectl delete replication myapp-rs
+```
+
+&nbsp;
+
 Deployment
 --
 
