@@ -20,6 +20,50 @@ Table of contents
 Pods
 --
 
+1. Lets deploy a pod using:
+```
+kubectl run nginx
+```
+This command will only deploy a Pod on your kubernetes worker node without any container inside it
+
+2. Now lets deploy a pod with a Nginx container
+```
+kubectl run nginx --image nginx
+```
+This command will only deploy a Pod on your kubernetes worker node with nginx container inside it
+
+3. Get running pod list using
+```
+kubectl get pod
+```
+4. Get running pod details using:
+```
+kubectl describe pod <pod-name>
+```
+5. Delete pod using
+```
+kubectl delete pod <pod-name>
+```
+6. Now lets try to deploy pod with its container using YAML file
+
+Create a `pod-definition.yml` file
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp-pod
+  labels:
+    name: myapp-pod
+    type: front-end
+spec:
+  containers:
+  - name: nginx-container
+    image: nginx
+```
+Deploy using following command
+```
+kubectl create -f pod-definition.yml
+```
 
 &nbsp;
 
