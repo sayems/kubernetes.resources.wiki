@@ -23,6 +23,51 @@ Pods
 
 &nbsp;
 
+Deployment
+--
+
+A Deployment provides declarative updates for Pods and ReplicaSets.
+
+You describe a desired state in a Deployment, and the Deployment Controller changes the actual state to the desired state at a controlled rate. You can define Deployments to create new ReplicaSets, or to remove existing Deployments and adopt all their resources with new Deployments.
+
+Create a `deployment-definition.yml` file
+
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myapp-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: myapp
+  template:
+    metadata:
+      name: myapp-pod
+      labels:
+        app: myapp
+    spec:
+      containers:
+      - name: myapp-container-pod
+        image: nginx
+```
+
+1. Lets deploy some pod with deployment using yml file
+```
+kubectl create -f deployment-definition.yml
+```
+2. Get list of replication controller
+```
+kubectl get deployments
+```
+3. Get list of Pods
+```
+kuberctl get pods
+```
+
+&nbsp;
+
 [top](#table-of-contents)
 
 &nbsp;
