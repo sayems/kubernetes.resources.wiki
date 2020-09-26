@@ -2,6 +2,13 @@ Instructions for installing [KinD](https://github.com/kubernetes-sigs/kind) (Kub
 
 &nbsp;
 
+Table of contents
+--
+- [Configuring kind Cluster](https://kind.sigs.k8s.io/docs/user/quick-start/#configuring-your-kind-cluster)
+   - [Multi-node clusters](#multinode-clusters)
+
+&nbsp;
+
 ## Go
 
 Start by installing [Go](https://golang.org/doc/install), if you don't already have it.
@@ -67,4 +74,21 @@ Create a cluster and switch the context of Kubectl:
 $ kind create cluster --name sample
 $ export KUBECONFIG="$(kind get kubeconfig-path --name="sample")"
 $ kubectl cluster-info
+```
+
+### Multi-node clusters
+
+Create a `kind.yaml` file in your `~` directory
+
+```yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+- role: worker
+- role: worker
+```
+Now, run the following command:
+```
+kind create cluster --config ~/kind.yaml
 ```
