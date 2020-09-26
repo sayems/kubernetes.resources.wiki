@@ -5,7 +5,7 @@ Instructions for installing [KinD](https://github.com/kubernetes-sigs/kind) (Kub
 Table of contents
 --
 - [Configuring kind Cluster](https://kind.sigs.k8s.io/docs/user/quick-start/#configuring-your-kind-cluster)
-   - [Multi-node clusters](#multinode-clusters)
+   - [Multi-node clusters](#multi-node-clusters)
 
 &nbsp;
 
