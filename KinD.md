@@ -90,5 +90,6 @@ nodes:
 ```
 Now, run the following command:
 ```
+cd ~
 kind create cluster --config ~/kind.yaml
 ```
